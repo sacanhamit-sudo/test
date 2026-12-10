@@ -1,0 +1,31 @@
+{
+  "version": "6.0",
+  "nxVersion": "24.1.1",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".env",
+        "hash": "1789558898280151593"
+      },
+      {
+        "file": "apps/worker/src/worker/__pycache__/__init__.cpython-314.pyc",
+        "hash": "16841351682784818232"
+      },
+      {
+        "file": "apps/worker/src/worker/workflows/__pycache__/__init__.cpython-314.pyc",
+        "hash": "16329155150829508432"
+      },
+      {
+        "file": "apps/worker/src/worker/workflows/__pycache__/vercel_tool_runner.cpython-314.pyc",
+        "hash": "1751227142930142051"
+      }
+    ],
+    "projectFileMap": {}
+  },
+  "externalNodesHash": "3244421341483603138",
+  "lockFileHash": "3244421341483603138",
+  "typescriptResolvable": true,
+  "catalogsHash": "5136264579831701344"
+}

@@ -1,0 +1,574 @@
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:18.477Z - [Client] Starting new daemon server in background
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:18.500Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+DEBUG nx::native::watch::watcher: watching started origin=/workspace/github__sacanhamit-sudo__test/workflow-vercel
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.732Z - [WATCHER]: Subscribed to changes within: /workspace/github__sacanhamit-sudo__test/workflow-vercel (native)
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.739Z - New daemon starting from: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/server.js
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.739Z - New daemon __dirname: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.739Z - New daemon nxVersion: 24.1.1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.741Z - New daemon getInstalledNxVersion(): 24.1.1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.745Z - Time taken for 'workspace context init' 542.49667ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.753Z - [Server] Starting outdated check interval (20ms)
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.755Z - Started listening on: /tmp/.nx/999/sockets/1a84b95f2ffb47012f28/d.sock
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.761Z - [LATEST-NX]: Pulling latest Nx...
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.762Z - [AI-AGENTS]: Starting agent configuration status computation
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:19.765Z - [Client] Server available
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:19.766Z - [Client] Daemon server started, pid=1122
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:19.766Z - [Messenger] Setting up socket listeners
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:19.767Z - [Messenger] listen() complete
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:19.769Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:19.770Z - [Messenger] Message sent
+[isolated-plugin] spawned worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1148, socket: /tmp/.nx/999/sockets/becc3267/p1122-0-ebec23b4.sock)
+[isolated-plugin] spawned worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1149, socket: /tmp/.nx/999/sockets/becc3267/p1122-1-ef6bdf3b.sock)
+[isolated-plugin] spawned worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1155, socket: /tmp/.nx/999/sockets/becc3267/p1122-2-cc72270e.sock)
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.871Z - Time taken for 'loadSpecifiedNxPlugins' 78.84606899999994ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.871Z - Time taken for 'spawn-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 23.1861550000001ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.871Z - Time taken for 'spawn-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 14.109936000000062ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.871Z - Time taken for 'spawn-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 11.391135000000077ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.880Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.881Z - Established a connection. Number of open connections: 2
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.882Z - Closed a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.884Z - Received raw message of length 6409
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.884Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.887Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.12238ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:19.915Z - Waiting for the in-progress project graph recomputation.
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1155) listening on /tmp/.nx/999/sockets/becc3267/p1122-2-cc72270e.sock
+Time taken for 'plugin worker 1155 node bootstrap' 34.331429ms
+Time taken for 'plugin worker 1155 until listening' 214.944198ms
+Time taken for 'plugin worker 1155 code loading' 179.07898899999998ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1148) listening on /tmp/.nx/999/sockets/becc3267/p1122-0-ebec23b4.sock
+Time taken for 'plugin worker 1148 node bootstrap' 62.140027ms
+Time taken for 'plugin worker 1148 until listening' 264.334916ms
+Time taken for 'plugin worker 1148 code loading' 199.532818ms
+[isolated-plugin] connected to worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1148)
+[isolated-plugin] connected to worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1155)
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.066Z - Time taken for 'start-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 299.355918ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.066Z - Time taken for 'start-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 253.28219799999988ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1149) listening on /tmp/.nx/999/sockets/becc3267/p1122-1-ef6bdf3b.sock
+Time taken for 'plugin worker 1149 node bootstrap' 41.736464ms
+Time taken for 'plugin worker 1149 until listening' 275.799384ms
+Time taken for 'plugin worker 1149 code loading' 231.95313499999997ms
+[isolated-plugin] connected to worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1149)
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.104Z - Time taken for 'start-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 310.2520400000001ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1155) connected
+Time taken for 'plugin worker 1155 waiting for host to connect' 55.72265899999999ms
+Time taken for 'plugin worker 1155 importing plugin' 51.63732200000001ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1155) loaded successfully
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.114Z - Time taken for 'Load Nx Plugin: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 352.9584259999999ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.114Z - Time taken for 'load-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 47.436583000000155ms
+Time taken for 'plugin worker 1155 ready' 275.441234ms
+Time taken for 'plugin worker 1155 waiting for load message' 2.847284000000002ms
+Time taken for 'plugin worker 1155 handling load message' 1.865259999999978ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1149) connected
+Time taken for 'plugin worker 1149 waiting for host to connect' 267.94935300000003ms
+Time taken for 'plugin worker 1149 importing plugin' 263.70889500000004ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1149) loaded successfully
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.371Z - Time taken for 'Load Nx Plugin: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 610.8804619999999ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.371Z - Time taken for 'load-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 266.6336960000001ms
+Time taken for 'plugin worker 1149 ready' 551.883892ms
+Time taken for 'plugin worker 1149 waiting for load message' 6.621033000000011ms
+Time taken for 'plugin worker 1149 handling load message' 1.485386999999946ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1148) connected
+Time taken for 'plugin worker 1148 waiting for host to connect' 460.07282899999996ms
+Time taken for 'plugin worker 1148 importing plugin' 457.834805ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1148) loaded successfully
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.520Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.520Z - [REQUEST]: 
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.521Z - [REQUEST]: 
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.522Z - Time taken for 'loadDefaultNxPlugins' 761.82495ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.522Z - Time taken for 'Load Nx Plugin: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 761.3949259999999ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.522Z - Time taken for 'load-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 455.6254749999998ms
+Time taken for 'plugin worker 1148 ready' 727.115296ms
+Time taken for 'plugin worker 1148 waiting for load message' 1.8319250000000693ms
+Time taken for 'plugin worker 1148 handling load message' 0.8136789999999792ms
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=5.633µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=814ns
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.528Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.531Z - [Messenger] Received message, length: 47
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.535Z - Streaming message to client: progress update for topic graph-construction
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.539Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.539Z - [Messenger] Received message, length: 153
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.540Z - [Messenger] Received message, length: 112
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.547Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.547Z - [Messenger] Received message, length: 47
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.083µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=713ns
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.565Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.565Z - [Messenger] Received message, length: 47
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.567Z - Time taken for 'build-project-configs' 27.024249999999938ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.567Z - Time taken for 'createNodes:merge' 7.229813999999806ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.567Z - Time taken for 'native-file-deps' 0.0038660000000163564ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.567Z - Time taken for 'get-workspace-files' 1.3731870000001436ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.568Z - Time taken for 'read cache' 0.19330700000000434ms
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 16.30403799999999ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.606Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.607Z - [Messenger] Received message, length: 47
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.610Z - [SYNC]: collect registered sync generators
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.620Z - Wrote project graph cache to /workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/workspace-data/project-graph.json
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.622Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.622Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.622Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.622Z - Done responding to the client project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.623Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 736. Response time: 1.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.623Z - [Messenger] Received message, length: 67049
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.626Z - Time taken for 'total for creating and serializing project graph' 735.007568ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.626Z - Time taken for 'total execution time for createProjectGraph()' 51.892867000000024ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.626Z - Time taken for 'createDependencies' 43.01594000000023ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.626Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 42.485225999999784ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.626Z - Time taken for 'createMetadata' 0.05622899999980291ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.626Z - Time taken for 'serialize graph' 0.8180339999998978ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.626Z - Time taken for 'write cache' 10.037964000000102ms
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.628Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.629Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.629Z - Received raw message of length 814
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.629Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.631Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.631Z - Responding to PRE_TASKS_EXECUTION message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.631Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.631Z - Done responding to the client handleRunPreTasksExecution
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.631Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 2. Response time: 0.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.631Z - [Messenger] Received message, length: 2
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.632Z - Time taken for 'preTasksExecution' 1.3830039999998007ms
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.778Z - [Messenger] Sending message type: HASH_TASKS_UPFRONT
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.778Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.779Z - Received raw message of length 8483
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.780Z - Received json message of type HASH_TASKS_UPFRONT
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.083148ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.790Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 951.682µs - processed 1 tasks, 0 reused (setup: 505.781µs, parallel_planning: 353.267µs, pool: 7 unique instructions)
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 5.223428ms - processed 1 plans (setup: 32.252µs, hashing: 5.190897ms)
+DEBUG nx::native::tasks::task_hasher: hash_plans_upfront COMPLETED in 5.340147ms - hashed 1 of 1 plans up front, 0 deferred (partition: 768ns, hashing: 5.339423ms)
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.805Z - Serializing response for HASH_TASKS_UPFRONT message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.805Z - Responding to HASH_TASKS_UPFRONT message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.805Z - [REQUEST]: Responding to the client. handleHashTasksUpfront
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.806Z - Done responding to the client handleHashTasksUpfront
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.806Z - Handled json message HASH_TASKS_UPFRONT. Handling time: 25. Response time: 1.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.806Z - [Messenger] Received message, length: 574
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.836Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.837Z - Received raw message of length 164
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.837Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.837Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.842Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.842Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.842Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.842Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:20.843Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 5. Response time: 1.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:20.845Z - [Messenger] Received message, length: 2
+Fetching nx...
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:23.976Z - [LATEST-NX]: Successfully pulled latest Nx to /home/appuser/.nx/tmp/tmp-1122-n7oJJggOb1mI
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:23.979Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:24.025Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code' not found
+DEBUG nx::native::ide::install: Editor command 'code-insiders' not found
+DEBUG nx::native::ide::install: Cursor extension installation not supported on this platform
+DEBUG nx::native::ide::install: No command available for editor: Cursor
+DEBUG nx::native::ide::install: Cursor extension installation not supported on this platform
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:24.027Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 0 partially configured, 4 non-configured
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.491Z - [Messenger] Sending message type: RECORD_TASK_RUNS
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.492Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.492Z - Received raw message of length 284
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.492Z - Received json message of type RECORD_TASK_RUNS
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.495Z - Serializing response for RECORD_TASK_RUNS message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.496Z - Responding to RECORD_TASK_RUNS message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.496Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.496Z - Done responding to the client handleRecordTaskRuns
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.496Z - Handled json message RECORD_TASK_RUNS. Handling time: 3. Response time: 1.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.496Z - [Messenger] Received message, length: 4
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.498Z - Established a connection. Number of open connections: 2
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.498Z - [Messenger] Sending message type: GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.498Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.499Z - Received raw message of length 116
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - Received json message of type GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - [AI-AGENTS]: Returning cached agent configuration status
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - Serializing response for GET_CONFIGURE_AI_AGENTS_STATUS message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - Responding to GET_CONFIGURE_AI_AGENTS_STATUS message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - [REQUEST]: Responding to the client. handleGetConfigureAiAgentsStatus
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - Done responding to the client handleGetConfigureAiAgentsStatus
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - Handled json message GET_CONFIGURE_AI_AGENTS_STATUS. Handling time: 0. Response time: 0.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.500Z - [Messenger] Received message, length: 281
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.500Z - Closed a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.502Z - [Messenger] Sending message type: POST_TASKS_EXECUTION
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.503Z - Received raw message of length 1792
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.503Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.503Z - Received json message of type POST_TASKS_EXECUTION
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.504Z - Serializing response for POST_TASKS_EXECUTION message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.504Z - Responding to POST_TASKS_EXECUTION message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.504Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.504Z - Done responding to the client handleRunPostTasksExecution
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.504Z - Handled json message POST_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:28.504Z - [Messenger] Received message, length: 4
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.504Z - Time taken for 'postTasksExecution' 0.43434499999966647ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.507Z - Time taken for 'hash_planner::setup_external_deps' 0.5057809999999999ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.507Z - Time taken for 'hash_planner::parallel_planning' 0.353267ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.507Z - Time taken for 'hash_planner::total' 0.951682ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:28.781Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:32.703Z - [Messenger] Setting up socket listeners
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.702Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:32.706Z - [Messenger] listen() complete
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.706Z - Established a connection. Number of open connections: 2
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.707Z - Closed a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:32.709Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:32.710Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.711Z - Received raw message of length 6409
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.712Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.713Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.083839ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.726Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.726Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.726Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.726Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.726Z - Done responding to the client project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.726Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 13. Response time: 0.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:32.727Z - [Messenger] Received message, length: 67049
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.728Z - Time taken for 'total for creating and serializing project graph' 13.137699000000794ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:32.737Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.852Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.853Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.857Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:33.857Z - [Messenger] Setting up socket listeners
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:33.860Z - [Messenger] listen() complete
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:33.863Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:33.863Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.864Z - Received raw message of length 6409
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.865Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.865Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.114132ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.882Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.883Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.883Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.883Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.883Z - Done responding to the client project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.883Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 18. Response time: 0.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:33.884Z - [Messenger] Received message, length: 67049
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.887Z - Time taken for 'total for creating and serializing project graph' 17.48098200000095ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:33.895Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.785Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.791Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.794Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:34.792Z - [Messenger] Setting up socket listeners
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:34.795Z - [Messenger] listen() complete
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:34.797Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:34.798Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.799Z - Received raw message of length 6409
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.800Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.800Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.360815ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.813Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.813Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.814Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.814Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.814Z - Done responding to the client project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.814Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 13. Response time: 1.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:34.814Z - [Messenger] Received message, length: 67049
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.815Z - Time taken for 'total for creating and serializing project graph' 13.01934699999947ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:34.824Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.886Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.888Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.889Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:37.888Z - [Messenger] Setting up socket listeners
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:37.892Z - [Messenger] listen() complete
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:37.896Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:37.897Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.900Z - Received raw message of length 6409
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.901Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.901Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.088827ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.913Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.913Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.913Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.913Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.913Z - Done responding to the client project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.913Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 12. Response time: 0.
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:37.914Z - [Messenger] Received message, length: 67049
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.915Z - Time taken for 'total for creating and serializing project graph' 11.8628690000005ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:37.923Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.501Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.503Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.504Z - Established a connection. Number of open connections: 1
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:42.504Z - [Messenger] Setting up socket listeners
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:42.507Z - [Messenger] listen() complete
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:42.510Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:42.510Z - [Messenger] Message sent
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.512Z - Received raw message of length 6409
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.512Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.512Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.122703ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.525Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.525Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.525Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.525Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.525Z - Done responding to the client project-graph
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.525Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 13. Response time: 0.
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.526Z - Time taken for 'total for creating and serializing project graph' 12.652623000001768ms
+[NX v24.1.1 Daemon Client] - 2026-12-10T14:37:42.526Z - [Messenger] Received message, length: 67049
+[NX v24.1.1 Daemon Server] - 2026-12-10T14:37:42.535Z - Closed a connection. Number of open connections: 0
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.869Z - [Server] lock file hash changed! old=1074309591620930867, new=3244421341483603138
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.872Z - [Server] Daemon outdated: LOCK_FILES_CHANGED
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.872Z - [Server] Restarting daemon...
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.876Z - Restarting daemon with script: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/start.js
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.877Z - Old daemon __dirname: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.877Z - Current process.execPath: /usr/bin/node
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.908Z - Started new daemon process in background
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:24.914Z - [LATEST-NX]: Cleaning up latest Nx installation from /home/appuser/.nx/tmp/tmp-1122-n7oJJggOb1mI
+DEBUG nx::native::watch::watcher: idle-window emitting events count=109
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/getting-started/python-sdk.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/cli/src/cli/__init__.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/getting-started/value-proposition.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/migration-v2-to-v3.mdx
+DEBUG nx::native::watch::watcher:   [delete] tools/normalise-lockfiles.sh
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/src/worker/__init__.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/scripts/linting/rules/determinism.yaml
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/src/worker/entrypoints/worker.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/assist-workflows-output.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/tests/test_deployed_app_name.py
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/src/worker/entrypoints/dev.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/workflows.mdx
+DEBUG nx::native::watch::watcher:   [delete] .gitattributes
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/pipeline_pattern.md
+DEBUG nx::native::watch::watcher:   [delete] packages/py/utils/src/utils/telemetry.py
+DEBUG nx::native::watch::watcher:   [delete] .gitignore
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/src/worker/entrypoints/__init__.py
+DEBUG nx::native::watch::watcher:   [delete] bunfig.toml
+DEBUG nx::native::watch::watcher:   [delete] packages/py/cli/src/cli/__main__.py
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/tests/test_graceful_shutdown.py
+DEBUG nx::native::watch::watcher:   [delete] packages/py/cli/src/cli/commands/__init__.py
+DEBUG nx::native::watch::watcher:   [delete] .env.example
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/_mistral_secrets.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/scheduling.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/workflow_testing.md
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/deploy.md
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/scripts/linting/rules/structure.yaml
+DEBUG nx::native::watch::watcher:   [delete] deploy/docker/Dockerfile.worker
+DEBUG nx::native::watch::watcher:   [delete] .mistral/registries.json
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/signals-queries-updates.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/cli/src/cli/main.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/concurrency.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/getting-started/core-concepts.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/assist-workflows-platform.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/handling-large-data.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/search-keys.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/streaming-consumption.mdx
+DEBUG nx::native::watch::watcher:   [delete] .dockerignore
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/assist-workflows.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/secure-workflows.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/triage.md
+DEBUG nx::native::watch::watcher:   [delete] .mistral/cache/14f94e3eaf3787e6/registry.json
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/activities.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/__init__.py
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/telemetry.py
+DEBUG nx::native::watch::watcher:   [delete] .mistral/generated.json
+DEBUG nx::native::watch::watcher:   [delete] packages/py/cli/pyproject.toml
+DEBUG nx::native::watch::watcher:   [delete] packages/py/utils/src/utils/logging.py
+DEBUG nx::native::watch::watcher:   [delete] .mistral/capabilities.json
+DEBUG nx::native::watch::watcher:   [delete] uv.lock
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/workflows.py
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/gateway.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/error-codes.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/workflows-plugins.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/connectors.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/workflows-exception.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/_base.py
+DEBUG nx::native::watch::watcher:   [delete] packages/py/utils/src/utils/mistral.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/getting-started/your-first-workflow.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/streaming.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/triggers.md
+DEBUG nx::native::watch::watcher:   [delete] .nxignore
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/tests/support/http_clients.py
+DEBUG nx::native::watch::watcher:   [delete] packages/py/cli/tests/test_commands.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/dependency-injection.mdx
+DEBUG nx::native::watch::watcher:   [delete] tools/lib.sh
+DEBUG nx::native::watch::watcher:   [delete] nx.json
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/diagnostics.md
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/rate-limiting.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/managed-deployments.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/scripts/test_workflow.py
+DEBUG nx::native::watch::watcher:   [delete] package.json
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/identity.md
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/scripts/linting/rules/imports.yaml
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/scripts/linting/rules/io.yaml
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/pyproject.toml
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/py.typed
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/getting-started/introduction.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/utils/src/utils/__init__.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/mistral_mcp.md
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/observability.mdx
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/tests/test_repeated_stop_signals.py
+DEBUG nx::native::watch::watcher:   [delete] packages/py/utils/tests/test_mistral.py
+DEBUG nx::native::watch::watcher:   [delete] deploy/docker/worker-packages/install.sh
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/src/worker/workflows/__init__.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/execution_ids.md
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/limitations.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/logging.py
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/_deployment-patterns.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/external-api-integration.mdx
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/project.json
+DEBUG nx::native::watch::watcher:   [delete] tools/install.sh
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/pyproject.toml
+DEBUG nx::native::watch::watcher:   [delete] apps/worker/src/worker/workflows/vercel_tool_runner.py
+DEBUG nx::native::watch::watcher:   [delete] .python-version
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/local-execution.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/testing.md
+DEBUG nx::native::watch::watcher:   [delete] bun.lock
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/SKILL.md
+DEBUG nx::native::watch::watcher:   [delete] packages/py/utils/src/utils/py.typed
+DEBUG nx::native::watch::watcher:   [delete] pyproject.toml
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/payload-encoding.mdx
+DEBUG nx::native::watch::watcher:   [delete] packages/py/utils/pyproject.toml
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/mistral.py
+DEBUG nx::native::watch::watcher:   [delete] tools/uv.sh
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/guides/durable-agents.mdx
+DEBUG nx::native::watch::watcher:   [delete] .agents/skills/capability-workflows/references/getting-started/installation.mdx
+DEBUG nx::native::watch::watcher:   [delete] mistral.json
+DEBUG nx::native::watch::watcher:   [delete] packages/py/env/src/env/app.py
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.608µs
+(node:1122) Warning: Closing file descriptor 35 on garbage collection
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1122) [DEP0137] DeprecationWarning: Closing a FileHandle object on garbage collection is deprecated. Please close FileHandle objects explicitly using FileHandle.prototype.close(). In the future, an error will be thrown if a file descriptor is closed during garbage collection.
+(node:1122) Warning: Closing file descriptor 29 on garbage collection
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:25.368Z - [LATEST-NX]: Cleaned up latest Nx installation from /home/appuser/.nx/tmp/tmp-1122-n7oJJggOb1mI
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:25.369Z - Server stopped because: "LOCK_FILES_CHANGED"
+DEBUG nx::native::watch::watcher: watching started origin=/workspace/github__sacanhamit-sudo__test/workflow-vercel
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.415Z - [WATCHER]: Subscribed to changes within: /workspace/github__sacanhamit-sudo__test/workflow-vercel (native)
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.420Z - New daemon starting from: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/server.js
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.420Z - New daemon __dirname: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.420Z - New daemon nxVersion: 24.1.1
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.422Z - New daemon getInstalledNxVersion(): 24.1.1
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.424Z - Time taken for 'workspace context init' 490.26006600000005ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.428Z - [Server] Starting outdated check interval (20ms)
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.429Z - Started listening on: /tmp/.nx/999/sockets/bac3011b9de9c531569a/d.sock
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.448Z - [LATEST-NX]: Pulling latest Nx...
+Failed to stat the Nx installation directory at "/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation". Error: ENOENT: no such file or directory, stat '/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation'
+    at statSync (node:fs:1746:25)
+    at getPackageManagerConfigRoot (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-manager.js:584:34)
+    at resolveVersionWithProvenance (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/provenance.js:31:118)
+    at /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/latest-nx.js:40:81
+    at getLatestNxTmpPath (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/latest-nx.js:53:7)
+    at getNxConsoleStatus (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/nx-console-operations.js:28:66)
+    at handleGetNxConsoleStatus (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/handle-nx-console.js:23:56)
+    at Server.<anonymous> (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/server.js:484:74)
+    at Object.onceWrapper (node:events:633:28)
+    at Server.emit (node:events:519:28) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation'
+}
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.458Z - [AI-AGENTS]: Starting agent configuration status computation
+[isolated-plugin] spawned worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1539, socket: /tmp/.nx/999/sockets/becc3267/p1500-0-6d308d79.sock)
+[isolated-plugin] spawned worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1540, socket: /tmp/.nx/999/sockets/becc3267/p1500-1-11eac380.sock)
+[isolated-plugin] spawned worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1551, socket: /tmp/.nx/999/sockets/becc3267/p1500-2-469a7673.sock)
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.607Z - Time taken for 'loadSpecifiedNxPlugins' 156.40251599999988ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.607Z - Time taken for 'spawn-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 19.751898999999867ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.607Z - Time taken for 'spawn-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 14.999876000000086ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.608Z - Time taken for 'spawn-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 81.23973999999998ms
+Failed to stat the Nx installation directory at "/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation". Error: ENOENT: no such file or directory, stat '/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation'
+    at statSync (node:fs:1746:25)
+    at getPackageManagerConfigRoot (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-manager.js:584:34)
+    at createRegistrySpawnContext (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-manager.js:918:24)
+    at packageRegistryView (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-manager.js:1024:71)
+    at ensurePackageHasProvenance (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/provenance.js:52:72)
+    at resolveVersionWithProvenance (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/provenance.js:36:12)
+    at async /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/latest-nx.js:40:29 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation'
+}
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1539) listening on /tmp/.nx/999/sockets/becc3267/p1500-0-6d308d79.sock
+Time taken for 'plugin worker 1539 node bootstrap' 95.748356ms
+Time taken for 'plugin worker 1539 until listening' 226.935302ms
+Time taken for 'plugin worker 1539 code loading' 129.604786ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1540) listening on /tmp/.nx/999/sockets/becc3267/p1500-1-11eac380.sock
+Time taken for 'plugin worker 1540 node bootstrap' 63.065976ms
+Time taken for 'plugin worker 1540 until listening' 195.784226ms
+Time taken for 'plugin worker 1540 code loading' 131.194244ms
+[isolated-plugin] connected to worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1539)
+[isolated-plugin] connected to worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1540)
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.779Z - Time taken for 'start-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 298.77647ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.780Z - Time taken for 'start-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 288.44538799999987ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1551) listening on /tmp/.nx/999/sockets/becc3267/p1500-2-469a7673.sock
+Time taken for 'plugin worker 1551 node bootstrap' 40.295278ms
+[isolated-plugin] connected to worker for "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1551)
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.827Z - Time taken for 'start-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 309.7582279999999ms
+Time taken for 'plugin worker 1551 until listening' 197.29824ms
+Time taken for 'plugin worker 1551 code loading' 144.69887500000002ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1551) connected
+Time taken for 'plugin worker 1551 waiting for host to connect' 64.702418ms
+Time taken for 'plugin worker 1551 importing plugin' 60.90500900000001ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 1551) loaded successfully
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.898Z - Time taken for 'Load Nx Plugin: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 454.8897830000001ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:26.898Z - Time taken for 'load-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 71.26925300000016ms
+Time taken for 'plugin worker 1551 ready' 269.826369ms
+Time taken for 'plugin worker 1551 waiting for load message' 5.2744089999999915ms
+Time taken for 'plugin worker 1551 handling load message' 2.4775170000000344ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1540) connected
+Time taken for 'plugin worker 1540 waiting for host to connect' 340.200253ms
+Time taken for 'plugin worker 1540 importing plugin' 336.48246299999994ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json" (pid: 1540) loaded successfully
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.061Z - Time taken for 'Load Nx Plugin: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 625.405434ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.061Z - Time taken for 'load-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/package-json' 282.45400199999995ms
+Time taken for 'plugin worker 1540 ready' 538.575717ms
+Time taken for 'plugin worker 1540 waiting for load message' 1.8599910000000364ms
+Time taken for 'plugin worker 1540 handling load message' 0.6837769999999637ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1539) connected
+Time taken for 'plugin worker 1539 waiting for host to connect' 507.11624000000006ms
+Time taken for 'plugin worker 1539 importing plugin' 503.494137ms
+[plugin-worker] "/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js" (pid: 1539) loaded successfully
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.228Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.228Z - [REQUEST]: 
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.228Z - [REQUEST]: 
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.230Z - Time taken for 'loadDefaultNxPlugins' 795.5075670000001ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.230Z - Time taken for 'Load Nx Plugin: /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 795.1443589999999ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.230Z - Time taken for 'load-plugin-worker:/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/plugins/js' 458.91964099999973ms
+Time taken for 'plugin worker 1539 ready' 737.258876ms
+Time taken for 'plugin worker 1539 waiting for load message' 2.4491669999999885ms
+Time taken for 'plugin worker 1539 handling load message' 0.6612609999999677ms
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=45.501µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.225µs
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 0.15605799999991632ms
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.856µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.761µs
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.251Z - Time taken for 'build-project-configs' 4.584552000000258ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.251Z - Time taken for 'createNodes:merge' 0.23456900000019232ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.251Z - Time taken for 'native-file-deps' 0.0016460000001643493ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.251Z - Time taken for 'get-workspace-files' 2.620796000000155ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.251Z - Time taken for 'read cache' 0.44152200000007724ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.257Z - [SYNC]: collect registered sync generators
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.260Z - Wrote project graph cache to /workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/workspace-data/project-graph.json
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.261Z - Time taken for 'total execution time for createProjectGraph()' 13.219993000000159ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.261Z - Time taken for 'createDependencies' 6.739358000000266ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.261Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 6.516623999999865ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.261Z - Time taken for 'createMetadata' 0.012522999999873718ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.261Z - Time taken for 'serialize graph' 0.006182999999964522ms
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:27.261Z - Time taken for 'write cache' 2.134121999999934ms
+Failed to stat the Nx installation directory at "/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation". Error: ENOENT: no such file or directory, stat '/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation'
+    at statSync (node:fs:1746:25)
+    at getPackageManagerConfigRoot (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-manager.js:584:34)
+    at createTempNpmDirectory (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-manager.js:785:46)
+    at preparePackageInstallation (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-json.js:287:84)
+    at installPackageToTmpAsync (/workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/utils/package-json.js:362:95)
+    at /workspace/github__sacanhamit-sudo__test/workflow-vercel/node_modules/nx/dist/src/daemon/server/latest-nx.js:41:78
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: '/workspace/github__sacanhamit-sudo__test/workflow-vercel/.nx/installation'
+}
+Fetching nx...
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:33.391Z - [LATEST-NX]: Successfully pulled latest Nx to /home/appuser/.nx/tmp/tmp-1500-x4zgkpwmsyQx
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:33.394Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:33.435Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code' not found
+DEBUG nx::native::ide::install: Editor command 'code-insiders' not found
+DEBUG nx::native::ide::install: Cursor extension installation not supported on this platform
+DEBUG nx::native::ide::install: No command available for editor: Cursor
+DEBUG nx::native::ide::install: Cursor extension installation not supported on this platform
+[NX v24.1.1 Daemon Server] - 2026-12-10T15:17:33.439Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 0 partially configured, 4 non-configured
