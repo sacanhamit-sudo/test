@@ -3,106 +3,213 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamit Saçan | Kişisel Blog</title>
-<meta name="description" content="Hamit Saçan kişisel web sayfası — Hakkımda, Blog ve İletişim.">
+<title>Hamit Saçan | Danışman &amp; İş Geliştirme Uzmanı</title>
+<meta name="description" content="Hamit Saçan — strateji, iş süreçleri ve dijital dönüşüm konularında danışmanlık. Hakkımda, hizmetlerim, blog yazılarım ve iletişim.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --primary:#1e3a5f;
-    --accent:#c9a227;
-    --bg:#f7f8fa;
-    --text:#2b2f36;
-    --muted:#6b7280;
-    --card:#ffffff;
-    --radius:12px;
-    --shadow:0 4px 18px rgba(30,58,95,.08);
+    --navy-950:#0a1c2e;
+    --navy-900:#0f2740;
+    --navy-800:#16395c;
+    --navy-700:#1e4a74;
+    --gold:#c9a227;
+    --gold-soft:#e3c766;
+    --ivory:#f8f6f1;
+    --paper:#ffffff;
+    --ink:#1d2530;
+    --muted:#5c6774;
+    --line:#e5e1d8;
+    --radius:14px;
+    --shadow-sm:0 2px 10px rgba(15,39,64,.06);
+    --shadow-md:0 12px 32px rgba(15,39,64,.12);
+    --font-display:"Fraunces",Georgia,serif;
+    --font-body:"Inter",-apple-system,"Segoe UI",Roboto,sans-serif;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  body{font-family:var(--font-body);background:var(--ivory);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
   a{text-decoration:none;color:inherit}
-  img{max-width:100%}
-  .container{max-width:1080px;margin:0 auto;padding:0 20px}
+  img,svg{display:block;max-width:100%}
+  .container{max-width:1140px;margin:0 auto;padding:0 24px}
+  section{padding:96px 0}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+  .kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+  h2{font-family:var(--font-display);font-weight:500;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.15;color:var(--navy-900);margin:14px 0 16px;letter-spacing:-.01em}
+  .lead{color:var(--muted);max-width:640px;font-size:1.06rem;margin-bottom:48px}
+  .dark .lead{color:#aeb9c6}
 
   /* NAV */
-  header{position:sticky;top:0;background:var(--primary);color:#fff;box-shadow:var(--shadow);z-index:100}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{font-size:1.25rem;font-weight:700;letter-spacing:.5px}
-  .logo span{color:var(--accent)}
-  nav ul{display:flex;gap:28px;list-style:none}
-  nav a{font-size:.95rem;opacity:.85;transition:.2s}
-  nav a:hover{opacity:1;color:var(--accent)}
-  .menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+  header{position:sticky;top:0;z-index:100;background:rgba(10,28,46,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-family:var(--font-display);font-size:1.3rem;color:#fff;letter-spacing:.01em}
+  .logo b{color:var(--gold);font-weight:600}
+  .nav ul{display:flex;gap:36px;list-style:none;align-items:center}
+  .nav a{font-size:.92rem;font-weight:500;color:#c6d0dc;transition:color .2s;position:relative;padding:6px 0}
+  .nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:width .25s}
+  .nav a:hover{color:#fff}
+  .nav a:hover::after{width:100%}
+  .nav .cta{background:var(--gold);color:var(--navy-950);font-weight:700;padding:10px 22px;border-radius:999px;font-size:.88rem}
+  .nav .cta::after{display:none}
+  .nav .cta:hover{background:var(--gold-soft);color:var(--navy-950)}
+  .menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.6rem;cursor:pointer;line-height:1}
 
   /* HERO */
-  .hero{background:linear-gradient(135deg,var(--primary) 0%,#2c5282 100%);color:#fff;padding:90px 0;text-align:center}
-  .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent);color:var(--primary);
-    display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-weight:800;margin:0 auto 24px}
-  .hero h1{font-size:2.6rem;margin-bottom:10px}
-  .hero p.sub{font-size:1.15rem;opacity:.85;max-width:620px;margin:0 auto 30px}
-  .btn{display:inline-block;background:var(--accent);color:var(--primary);font-weight:600;
-    padding:12px 30px;border-radius:30px;transition:.2s}
-  .btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
-  .btn-outline{background:transparent;border:2px solid #fff;color:#fff;margin-left:12px}
-  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .hero{position:relative;background:linear-gradient(160deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%);color:#fff;overflow:hidden;padding:110px 0 90px}
+  .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
+  .hero-glow{position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%);top:-220px;right:-140px;pointer-events:none}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero h1{font-family:var(--font-display);font-weight:500;font-size:clamp(2.4rem,5vw,3.9rem);line-height:1.08;letter-spacing:-.015em;margin:18px 0 20px}
+  .hero h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero p.sub{color:#b9c4d2;font-size:1.1rem;max-width:520px;margin-bottom:34px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem;padding:14px 30px;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none}
+  .btn-gold{background:var(--gold);color:var(--navy-950)}
+  .btn-gold:hover{background:var(--gold-soft);transform:translateY(-2px);box-shadow:0 10px 26px rgba(201,162,39,.32)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff;background:transparent}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft);transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:0;margin-top:52px;border-top:1px solid rgba(255,255,255,.14);padding-top:28px}
+  .stat{flex:1;padding-right:28px}
+  .stat+.stat{border-left:1px solid rgba(255,255,255,.14);padding-left:28px}
+  .stat b{display:block;font-family:var(--font-display);font-size:1.9rem;font-weight:500;color:var(--gold-soft);line-height:1.1}
+  .stat span{font-size:.82rem;color:#93a3b5;letter-spacing:.04em}
+  .hero-visual{position:relative}
+  .hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 24px 48px rgba(0,0,0,.35))}
+  .hero-badge{position:absolute;background:var(--paper);color:var(--navy-900);border-radius:12px;box-shadow:var(--shadow-md);padding:12px 18px;font-size:.82rem;font-weight:600;display:flex;align-items:center;gap:10px}
+  .hero-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--gold)}
+  .badge-1{bottom:14%;left:-6%}
+  .badge-2{top:10%;right:-4%}
 
-  /* SECTIONS */
-  section{padding:80px 0}
-  section h2{font-size:2rem;color:var(--primary);margin-bottom:12px;position:relative;display:inline-block}
-  section h2::after{content:"";display:block;width:56px;height:4px;background:var(--accent);border-radius:2px;margin-top:8px}
-  .lead{color:var(--muted);margin-bottom:40px;max-width:700px}
+  /* TRUST BAR */
+  .trust{background:var(--paper);border-bottom:1px solid var(--line);padding:34px 0}
+  .trust .container{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:space-between}
+  .trust p{font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9aa3ad;white-space:nowrap}
+  .marks{display:flex;gap:44px;flex-wrap:wrap;align-items:center}
+  .marks span{font-family:var(--font-display);font-size:1.05rem;color:#b4bcc4;letter-spacing:.08em;font-weight:500}
 
-  /* HAKKIMDA */
-  .about-grid{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:start}
-  .about-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px}
-  .about-card h3{color:var(--primary);margin-bottom:12px}
-  .about-card p{margin-bottom:14px}
-  .facts li{list-style:none;padding:10px 0;border-bottom:1px solid #eef0f3;font-size:.95rem}
-  .facts li:last-child{border:none}
-  .facts b{color:var(--primary)}
-  .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-  .skill{background:#eef2f7;color:var(--primary);padding:6px 14px;border-radius:20px;font-size:.85rem;font-weight:600}
+  /* SECTION HEAD */
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+
+  /* SERVICES */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),transparent);opacity:0;transition:opacity .25s}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:transparent}
+  .card:hover::before{opacity:1}
+  .card .icon{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--navy-900),var(--navy-700));color:var(--gold-soft);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+  .card h3{font-family:var(--font-display);font-weight:500;font-size:1.25rem;color:var(--navy-900);margin-bottom:10px}
+  .card p{font-size:.94rem;color:var(--muted)}
+
+  /* PROCESS */
+  .process{background:var(--navy-950);color:#fff;position:relative;overflow:hidden}
+  .process::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.1),transparent 65%);bottom:-260px;left:-160px}
+  .steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+  .step{position:relative;z-index:1}
+  .step .num{font-family:var(--font-display);font-size:2.6rem;color:rgba(201,162,39,.35);font-weight:500;line-height:1}
+  .step h3{font-size:1.05rem;font-weight:600;margin:14px 0 8px;color:#fff}
+  .step p{font-size:.9rem;color:#9dabb9}
+  .step::after{content:"";position:absolute;top:22px;left:calc(50% + 34px);width:calc(100% - 68px);height:1px;background:linear-gradient(90deg,rgba(201,162,39,.5),transparent)}
+  .step:last-child::after{display:none}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .portrait{position:relative}
+  .portrait-card{background:linear-gradient(160deg,var(--navy-900),var(--navy-700));border-radius:20px;aspect-ratio:4/4.6;overflow:hidden;position:relative;box-shadow:var(--shadow-md)}
+  .portrait-card svg{position:absolute;inset:0;width:100%;height:100%}
+  .portrait-name{position:absolute;left:24px;bottom:24px;background:rgba(10,28,46,.78);backdrop-filter:blur(8px);color:#fff;padding:14px 22px;border-radius:12px;border:1px solid rgba(255,255,255,.12)}
+  .portrait-name b{display:block;font-family:var(--font-display);font-size:1.15rem;font-weight:500}
+  .portrait-name span{font-size:.8rem;color:var(--gold-soft)}
+  .about-text p{color:var(--muted);margin-bottom:16px}
+  .about-text strong{color:var(--navy-900)}
+  .timeline{margin:30px 0 26px;border-left:2px solid var(--line);padding-left:26px;display:grid;gap:22px}
+  .tl-item{position:relative}
+  .tl-item::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.18)}
+  .tl-item b{color:var(--navy-900);font-size:.95rem}
+  .tl-item time{display:block;font-size:.78rem;font-weight:700;letter-spacing:.08em;color:var(--gold);margin-bottom:2px}
+  .tl-item span{font-size:.9rem;color:var(--muted)}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:var(--paper);border:1px solid var(--line);color:var(--navy-800);padding:8px 18px;border-radius:999px;font-size:.84rem;font-weight:600;transition:.2s}
+  .skill:hover{border-color:var(--gold);color:var(--navy-950);transform:translateY(-2px)}
+
+  /* QUOTE */
+  .quote{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .quote-inner{max-width:820px;margin:0 auto;text-align:center;position:relative;padding:0 24px}
+  .quote .mark{font-family:var(--font-display);font-size:5rem;line-height:1;color:var(--gold);opacity:.85}
+  .quote blockquote{font-family:var(--font-display);font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:400;line-height:1.45;color:var(--navy-900);margin:8px 0 26px}
+  .quote cite{font-style:normal;font-size:.9rem;color:var(--muted)}
+  .quote cite b{color:var(--navy-900)}
 
   /* BLOG */
-  .blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
-  .post{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
-    transition:.25s;display:flex;flex-direction:column}
-  .post:hover{transform:translateY(-5px);box-shadow:0 10px 26px rgba(30,58,95,.14)}
-  .post .thumb{height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;color:#fff}
-  .t1{background:#2c5282}.t2{background:#c9a227}.t3{background:#4a6fa5}
-  .post-body{padding:22px;flex:1}
-  .post .tag{font-size:.75rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1px}
-  .post h3{font-size:1.15rem;margin:8px 0;color:var(--primary)}
+  .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .post{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+  .post:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
+  .post .thumb{position:relative;aspect-ratio:16/9;overflow:hidden}
+  .post .thumb svg{width:100%;height:100%;transition:transform .4s}
+  .post:hover .thumb svg{transform:scale(1.05)}
+  .post .tag{position:absolute;top:14px;left:14px;background:rgba(10,28,46,.85);backdrop-filter:blur(6px);color:var(--gold-soft);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+  .post-body{padding:26px;flex:1}
+  .post h3{font-family:var(--font-display);font-weight:500;font-size:1.22rem;line-height:1.3;color:var(--navy-900);margin-bottom:10px}
+  .post h3 a:hover{color:var(--navy-700)}
   .post p{font-size:.92rem;color:var(--muted)}
-  .post .meta{padding:0 22px 20px;font-size:.8rem;color:#9aa1ab}
+  .post .meta{padding:0 26px 24px;font-size:.8rem;color:#9aa3ad;display:flex;align-items:center;gap:8px}
+  .post .meta::before{content:"";width:18px;height:1px;background:var(--gold)}
 
-  /* İLETİŞİM */
-  .contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
-  .contact-info .item{display:flex;gap:14px;align-items:flex-start;margin-bottom:22px}
-  .contact-info .icon{width:44px;height:44px;border-radius:10px;background:var(--primary);color:#fff;
-    display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
-  .contact-info b{display:block;color:var(--primary)}
-  .contact-info span{font-size:.92rem;color:var(--muted)}
-  form{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px}
+  /* CONTACT */
+  .contact{background:linear-gradient(160deg,var(--navy-950),var(--navy-900));color:#fff}
+  .contact .kicker{color:var(--gold-soft)}
+  .contact h2{color:#fff}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .c-item{display:flex;gap:18px;align-items:flex-start;margin-bottom:28px}
+  .c-item .icon{width:48px;height:48px;border-radius:12px;background:rgba(201,162,39,.14);border:1px solid rgba(201,162,39,.3);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .c-item b{display:block;font-size:.95rem;margin-bottom:2px}
+  .c-item span{font-size:.9rem;color:#aeb9c6}
+  .note{font-size:.85rem;color:#8fa0b2;margin-top:34px;padding:16px 20px;border:1px dashed rgba(255,255,255,.2);border-radius:10px}
+  form{background:var(--paper);border-radius:18px;padding:38px;box-shadow:0 30px 60px rgba(0,0,0,.3);color:var(--ink)}
   .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  label{font-size:.85rem;font-weight:600;color:var(--primary);display:block;margin:14px 0 6px}
-  input,textarea{width:100%;padding:12px 14px;border:1px solid #dfe3e8;border-radius:8px;font-size:.95rem;font-family:inherit}
-  input:focus,textarea:focus{outline:none;border-color:var(--accent)}
-  form .btn{border:none;cursor:pointer;margin-top:20px;width:100%}
+  label{font-size:.82rem;font-weight:700;color:var(--navy-900);display:block;margin:18px 0 7px;letter-spacing:.02em}
+  input,textarea{width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px;font-size:.95rem;font-family:inherit;background:var(--ivory);transition:border-color .2s,box-shadow .2s;color:var(--ink)}
+  input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.15);background:#fff}
+  form .btn{width:100%;justify-content:center;margin-top:26px;font-size:1rem}
 
-  footer{background:var(--primary);color:#cbd5e1;text-align:center;padding:28px 0;font-size:.88rem}
-  footer .socials{margin-bottom:10px}
-  footer .socials a{margin:0 10px;opacity:.8;transition:.2s}
-  footer .socials a:hover{opacity:1;color:var(--accent)}
+  /* FOOTER */
+  footer{background:var(--navy-950);color:#8fa0b2;padding:56px 0 34px;border-top:1px solid rgba(255,255,255,.06)}
+  .footer-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:40px}
+  footer .logo{font-size:1.15rem}
+  footer p{font-size:.88rem;max-width:340px;margin-top:12px}
+  .footer-links{display:flex;gap:56px;flex-wrap:wrap}
+  .footer-links b{display:block;color:#d5dde6;font-size:.85rem;margin-bottom:14px;letter-spacing:.06em;text-transform:uppercase;font-size:.75rem}
+  .footer-links a{display:block;font-size:.9rem;margin-bottom:10px;transition:color .2s}
+  .footer-links a:hover{color:var(--gold-soft)}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem}
 
-  @media(max-width:820px){
-    .about-grid,.contact-grid{grid-template-columns:1fr}
-    .form-row{grid-template-columns:1fr}
+  /* REVEAL */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* RESPONSIVE */
+  @media(max-width:960px){
+    .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+    .cards,.posts{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr;gap:36px}
+    .step::after{display:none}
+    .hero-visual{max-width:520px}
+    .portrait{max-width:420px}
+  }
+  @media(max-width:640px){
+    section{padding:72px 0}
+    .cards,.posts,.steps{grid-template-columns:1fr}
+    .hero-stats{flex-direction:column;gap:18px}
+    .stat+.stat{border-left:none;padding-left:0;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
     .menu-btn{display:block}
-    nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--primary);
-      flex-direction:column;padding:20px;gap:16px;text-align:center}
-    nav ul.open{display:flex}
-    .hero h1{font-size:2rem}
-    .btn-outline{margin-left:0;margin-top:12px}
+    .nav ul{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy-950);flex-direction:column;align-items:flex-start;padding:24px;gap:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav ul.open{display:flex}
+    .form-row{grid-template-columns:1fr}
+    .badge-1,.badge-2{display:none}
   }
 </style>
 </head>
@@ -110,95 +217,264 @@
 
 <header>
   <div class="container nav">
-    <div class="logo">Hamit <span>Saçan</span></div>
+    <div class="logo">Hamit <b>Saçan</b></div>
     <nav>
-      <button class="menu-btn" onclick="document.querySelector('nav ul').classList.toggle('open')">&#9776;</button>
+      <button class="menu-btn" onclick="document.querySelector('.nav ul').classList.toggle('open')" aria-label="Menü">&#9776;</button>
       <ul>
-        <li><a href="#anasayfa">Anasayfa</a></li>
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#surec">Süreç</a></li>
         <li><a href="#hakkimda">Hakkımda</a></li>
         <li><a href="#blog">Blog</a></li>
-        <li><a href="#iletisim">İletişim</a></li>
+        <li><a href="#iletisim" class="cta">İletişime Geçin</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<!-- ANASAYFA / HERO -->
-<section class="hero" id="anasayfa">
+<!-- HERO -->
+<section class="hero dark">
+  <div class="hero-glow"></div>
+  <div class="container hero-grid">
+    <div>
+      <span class="kicker">Yönetim Danışmanlığı</span>
+      <h1>Büyümeyi planlı hale getiren <em>stratejik danışmanlık</em></h1>
+      <p class="sub">Merhaba, ben Hamit Saçan. X Danışmanlık A.Ş.'de danışman olarak işletmelerin strateji, süreç ve dijital dönüşüm yolculuğunda güvenilir bir rehber oluyorum.</p>
+      <div class="hero-actions">
+        <a href="#iletisim" class="btn btn-gold">Projenizi Konuşalım</a>
+        <a href="#hizmetler" class="btn btn-ghost">Hizmetleri İnceleyin</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>8+</b><span>YILLIK DENEYİM</span></div>
+        <div class="stat"><b>40+</b><span>TAMAMLANAN PROJE</span></div>
+        <div class="stat"><b>%98</b><span>MÜŞTERİ MEMNUNİYETİ</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <svg viewBox="0 0 520 440" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Büyüme grafiği görseli">
+        <defs>
+          <linearGradient id="barGold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e3c766"/><stop offset="1" stop-color="#c9a227"/>
+          </linearGradient>
+          <linearGradient id="lineGold" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#c9a227"/><stop offset="1" stop-color="#f2dc9b"/>
+          </linearGradient>
+          <linearGradient id="pane" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1e4a74"/><stop offset="1" stop-color="#0f2740"/>
+          </linearGradient>
+        </defs>
+        <rect x="20" y="20" width="480" height="400" rx="20" fill="url(#pane)" stroke="rgba(255,255,255,.14)"/>
+        <g stroke="rgba(255,255,255,.08)"><line x1="50" y1="120" x2="470" y2="120"/><line x1="50" y1="200" x2="470" y2="200"/><line x1="50" y1="280" x2="470" y2="280"/><line x1="50" y1="360" x2="470" y2="360"/></g>
+        <rect x="70" y="290" width="58" height="90" rx="6" fill="rgba(255,255,255,.16)"/>
+        <rect x="160" y="250" width="58" height="130" rx="6" fill="rgba(255,255,255,.24)"/>
+        <rect x="250" y="200" width="58" height="180" rx="6" fill="rgba(255,255,255,.34)"/>
+        <rect x="340" y="150" width="58" height="230" rx="6" fill="url(#barGold)"/>
+        <path d="M70 300 C 130 290, 170 250, 210 225 S 300 160, 369 128 S 430 96, 452 84" stroke="url(#lineGold)" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="452" cy="84" r="9" fill="#f2dc9b"/>
+        <circle cx="452" cy="84" r="17" stroke="rgba(242,220,155,.4)" stroke-width="2"/>
+        <path d="M96 96 l40 0 M116 76 l0 40" stroke="rgba(201,162,39,.8)" stroke-width="3" stroke-linecap="round"/>
+        <g font-family="Georgia,serif" fill="rgba(255,255,255,.85)" font-size="15">
+          <text x="64" y="70" font-style="italic">büyüme</text>
+        </g>
+      </svg>
+      <div class="hero-badge badge-1"><span class="dot"></span>Sürdürülebilir büyüme</div>
+      <div class="hero-badge badge-2"><span class="dot"></span>Veri odaklı kararlar</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
   <div class="container">
-    <div class="avatar">HS</div>
-    <h1>Hamit Saçan</h1>
-    <p class="sub">Danışman &amp; İş Geliştirme Uzmanı — X Danışmanlık A.Ş. İşletmelerin büyüme yolculuğunda strateji, süreç ve verimlilik konularında yanlarında yer alıyorum.</p>
-    <a href="#blog" class="btn">Blog Yazıları</a>
-    <a href="#iletisim" class="btn btn-outline">Bana Ulaşın</a>
+    <p>Beraber çalıştığım kurumlar</p>
+    <div class="marks reveal">
+      <span>ATLAS HOLDİNG</span><span>MERİDYEN A.Ş.</span><span>VEKTÖR GRUP</span><span>KARE ENERJİ</span><span>NORVEN</span>
+    </div>
+  </div>
+</div>
+
+<!-- HİZMETLER -->
+<section id="hizmetler">
+  <div class="container">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="kicker">Hizmetler</span>
+        <h2>İşletmenizin ihtiyacına göre<br>şekillenen danışmanlık</h2>
+      </div>
+      <p class="lead" style="margin-bottom:0">Her organizasyon farklıdır. Bu yüzden standart şablonlar yerine, kurumunuza özel çözümler tasarlıyorum.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div>
+        <h3>Strateji Geliştirme</h3>
+        <p>Pazar analizi ve konumlandırma çalışmalarıyla 3 yıllık uygulanabilir büyüme yol haritaları.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2.4"/><circle cx="19" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M6.8 7.6 10 15.8M17.2 7.6 14 15.8"/></svg></div>
+        <h3>İş Süreçleri Yönetimi</h3>
+        <p>Mevcut süreçlerin haritalanması, darboğazların giderilmesi ve standartların kurulması.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg></div>
+        <h3>Proje Yönetimi</h3>
+        <p>Portföy önceliklendirme, kaynak planlama ve proje ofisi (PMO) kurulum desteği.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.3"/><path d="M21 4v5h-5"/></svg></div>
+        <h3>Dijital Dönüşüm</h3>
+        <p>Doğru teknoloji seçimi, veri altyapısı ve değişim yönetimiyle kademeli dönüşüm.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <h3>Raporlama &amp; Analiz</h3>
+        <p>Yönetim gösterge panelleri ve KPI sistemleriyle veriye dayalı karar altyapısı.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+        <h3>Eğitim &amp; Koçluk</h3>
+        <p>Yönetici ve ekip gelişimi için uygulama odaklı atölyeler ve birebir koçluk.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SÜREÇ -->
+<section id="surec" class="process dark">
+  <div class="container">
+    <span class="kicker">Çalışma Modeli</span>
+    <h2>Şeffaf, ölçülebilir ve<br>sonuç odaklı bir süreç</h2>
+    <p class="lead" style="margin-bottom:64px">Her projede aynı disiplini izliyorum: anlamadan çözüm üretmem, uygulamadan bırakmam.</p>
+    <div class="steps">
+      <div class="step reveal"><div class="num">01</div><h3>Keşif</h3><p>İşletmenizi, hedeflerinizi ve kısıtlarınızı yerinde dinliyor, ihtiyaç analizi çıkarıyorum.</p></div>
+      <div class="step reveal"><div class="num">02</div><h3>Analiz</h3><p>Veri ve süreçleri inceliyor; fırsat alanlarını öncelik ve etkilerine göre sıralıyorum.</p></div>
+      <div class="step reveal"><div class="num">03</div><h3>Yol Haritası</h3><p>Uygulanabilir, kaynakları gerçekçi planlanmış bir aksiyon planını birlikte onaylıyoruz.</p></div>
+      <div class="step reveal"><div class="num">04</div><h3>Uygulama &amp; Ölçüm</h3><p>Ekibinizle sahadayım; ilerlemeyi KPI'larla izliyor, sonuçları raporluyorum.</p></div>
+    </div>
   </div>
 </section>
 
 <!-- HAKKIMDA -->
 <section id="hakkimda">
-  <div class="container">
-    <h2>Hakkımda</h2>
-    <p class="lead">Kısa tanıtımım, profesyonel geçmişim ve uzmanlık alanlarım.</p>
-    <div class="about-grid">
-      <div class="about-card">
-        <h3>Merhaba, ben Hamit 👋</h3>
-        <p><strong>X Danışmanlık A.Ş.</strong> bünyesinde danışman olarak çalışıyorum. Kobi ve kurumsal firmalara iş süreçleri iyileştirme, stratejik planlama ve dijital dönüşüm konularında danışmanlık hizmeti veriyorum.</p>
-        <p>Analitik düşünmeyi, sorunları sade çözümlerle ele almayı ve insan odaklı çalışmayı önemsiyorum. Bu blogda; sektör gözlemlerimi, iş hayatından derslerimi ve danışmanlık deneyimlerimden edindiğim pratik bilgileri paylaşıyorum.</p>
-        <h3 style="margin-top:24px">Uzmanlık Alanları</h3>
-        <div class="skills">
-          <span class="skill">Strateji Geliştirme</span>
-          <span class="skill">İş Süreçleri</span>
-          <span class="skill">Proje Yönetimi</span>
-          <span class="skill">Dijital Dönüşüm</span>
-          <span class="skill">Raporlama &amp; Analiz</span>
-          <span class="skill">Eğitim &amp; Koçluk</span>
-        </div>
+  <div class="container about-grid">
+    <div class="portrait reveal">
+      <div class="portrait-card">
+        <svg viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hamit Saçan portre görseli">
+          <defs>
+            <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#1e4a74"/><stop offset="1" stop-color="#0a1c2e"/>
+            </linearGradient>
+            <radialGradient id="pglow" cx=".5" cy=".32" r=".65">
+              <stop offset="0" stop-color="rgba(201,162,39,.35)"/><stop offset="1" stop-color="transparent"/>
+            </radialGradient>
+          </defs>
+          <rect width="400" height="460" fill="url(#pbg)"/>
+          <rect width="400" height="460" fill="url(#pglow)"/>
+          <g stroke="rgba(255,255,255,.09)" fill="none"><path d="M0 90h400M0 180h400M0 270h400M0 360h400M100 0v460M200 0v460M300 0v460"/></g>
+          <circle cx="200" cy="175" r="72" fill="rgba(255,255,255,.14)"/>
+          <circle cx="200" cy="175" r="72" fill="none" stroke="#c9a227" stroke-width="3"/>
+          <text x="200" y="196" text-anchor="middle" font-family="Georgia,serif" font-size="58" fill="#f2dc9b" font-weight="600">HS</text>
+          <path d="M110 350c20-52 55-78 90-78s70 26 90 78" fill="rgba(255,255,255,.12)"/>
+          <path d="M110 350c20-52 55-78 90-78s70 26 90 78" fill="none" stroke="rgba(201,162,39,.55)" stroke-width="2"/>
+          <g stroke="rgba(255,255,255,.25)" stroke-width="1.5" fill="none">
+            <circle cx="64" cy="80" r="20"/><path d="M52 80h24M64 68v24"/>
+            <circle cx="340" cy="392" r="24"/><path d="M330 392h20M340 382v20"/>
+          </g>
+        </svg>
       </div>
-      <div class="about-card">
-        <h3>Kısa Bilgiler</h3>
-        <ul class="facts">
-          <li><b>Görev:</b> Danışman</li>
-          <li><b>Şirket:</b> X Danışmanlık A.Ş.</li>
-          <li><b>Sektör:</b> Yönetim Danışmanlığı</li>
-          <li><b>Deneyim:</b> 8+ yıl</li>
-          <li><b>Konum:</b> İstanbul, Türkiye</li>
-          <li><b>Diller:</b> Türkçe, İngilizce</li>
-        </ul>
+      <div class="portrait-name"><b>Hamit Saçan</b><span>Danışman · X Danışmanlık A.Ş.</span></div>
+    </div>
+    <div class="about-text">
+      <span class="kicker">Hakkımda</span>
+      <h2>Doğru soruyu soran,<br>sonucu sahada taşıyan danışman</h2>
+      <p><strong>X Danışmanlık A.Ş.</strong> bünyesinde KOBİ'lerden kurumsal firmalara uzanan geniş bir yelpazede çalışıyorum. İş süreçleri iyileştirme, stratejik planlama ve dijital dönüşüm projelerinde hem strateji masasında hem de sahada yer alıyorum.</p>
+      <p>Anlayışım basit: <strong>önce dinle, sonra analiz et, en sade çözümü uygula.</strong> Raporlarla bitmeyen, işletmenin günlük hayatına dokunan danışmanlık savunucusuyum.</p>
+      <div class="timeline">
+        <div class="tl-item"><time>2022 — GÜNÜMÜZ</time><b>Danışman · X Danışmanlık A.Ş.</b><span>Strateji ve dijital dönüşüm projelerinin yürütülmesi</span></div>
+        <div class="tl-item"><time>2019 — 2022</time><b>Proje Lideri · Yönetim Danışmanlığı</b><span>Çok paydaşlı süreç iyileştirme projelerinin yönetimi</span></div>
+        <div class="tl-item"><time>2017 — 2019</time><b>Kıdemli Analist</b><span>Performans analizleri ve raporlama altyapıları</span></div>
+      </div>
+      <div class="skills">
+        <span class="skill">Strateji Geliştirme</span><span class="skill">İş Süreçleri</span><span class="skill">Proje Yönetimi</span><span class="skill">Dijital Dönüşüm</span><span class="skill">Raporlama &amp; Analiz</span><span class="skill">Eğitim &amp; Koçluk</span>
       </div>
     </div>
   </div>
 </section>
 
+<!-- REFERANS -->
+<section class="quote">
+  <div class="quote-inner reveal">
+    <div class="mark">&ldquo;</div>
+    <blockquote>Hamit Bey, sadece rapor hazırlayan değil, uygulamanın içine girip sonuç taşıyan bir danışman. Altı ayda sipariş-teslim süremizi %30 kısalttık.</blockquote>
+    <cite><b>Murat K.</b> — Genel Müdür, Üretim (referans detayları talep üzerine)</cite>
+  </div>
+</section>
+
 <!-- BLOG -->
-<section id="blog" style="background:#eef2f7">
+<section id="blog">
   <div class="container">
-    <h2>Blog</h2>
-    <p class="lead">Sektör, iş hayatı ve kişisel gelişim üzerine yazdığım güncel yazılar.</p>
-    <div class="blog-grid">
-      <article class="post">
-        <div class="thumb t1">📈</div>
-        <div class="post-body">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="kicker">Blog</span>
+        <h2>Sektör notları ve<br>sahadan dersler</h2>
+      </div>
+      <p class="lead" style="margin-bottom:0">Danışmanlık pratiğinden süzüp yazıya döktüğüm, kısa ve uygulanabilir yazılar.</p>
+    </div>
+    <div class="posts">
+      <article class="post reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Durum tespiti görseli">
+            <defs><linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16395c"/><stop offset="1" stop-color="#0a1c2e"/></linearGradient></defs>
+            <rect width="400" height="225" fill="url(#b1)"/>
+            <circle cx="200" cy="112" r="58" fill="none" stroke="#c9a227" stroke-width="2.5"/>
+            <circle cx="200" cy="112" r="58" fill="rgba(201,162,39,.08)"/>
+            <path d="M200 54v-16M200 186v16M142 112h-16M274 112h-16" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="m216 96-11 21-21 11 11-21z" fill="#e3c766"/>
+            <g stroke="rgba(255,255,255,.14)"><path d="M0 40h400M0 185h400"/></g>
+          </svg>
           <span class="tag">Danışmanlık</span>
-          <h3>Etkin Bir Durum Tespiti Nasıl Yapılır?</h3>
-          <p>Danışmanlık sürecinin ilk adımı olan durum tespitinde, doğru sorularla hızlı ve isabetli sonuçlar almanın yolları.</p>
+        </div>
+        <div class="post-body">
+          <h3><a href="#">Etkin Bir Durum Tespiti Nasıl Yapılır?</a></h3>
+          <p>Danışmanlık sürecinin ilk adımında, doğru sorularla hızlı ve isabetli sonuçlar almanın yolları.</p>
         </div>
         <div class="meta">12 Mayıs 2025 · 6 dk okuma</div>
       </article>
-      <article class="post">
-        <div class="thumb t2">⚙️</div>
-        <div class="post-body">
+      <article class="post reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Süreç yönetimi görseli">
+            <defs><linearGradient id="b2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6d1a"/><stop offset="1" stop-color="#4d3d0f"/></linearGradient></defs>
+            <rect width="400" height="225" fill="url(#b2)"/>
+            <g fill="rgba(255,255,255,.92)">
+              <rect x="86" y="72" width="66" height="82" rx="8"/>
+              <rect x="167" y="52" width="66" height="102" rx="8" opacity=".78"/>
+              <rect x="248" y="92" width="66" height="62" rx="8" opacity=".55"/>
+            </g>
+            <path d="M152 113h15M233 113h15" stroke="#f2dc9b" stroke-width="3" stroke-linecap="round"/>
+            <path d="m163 108 6 5-6 5M244 108l6 5-6 5" fill="none" stroke="#f2dc9b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
           <span class="tag">İş Süreçleri</span>
-          <h3>KOBİ'lerde Süreç Yönetimine Başlangıç</h3>
+        </div>
+        <div class="post-body">
+          <h3><a href="#">KOBİ'lerde Süreç Yönetimine Başlangıç</a></h3>
           <p>Küçük ekipler için büyük yazılımlara ihtiyaç duymadan süreçleri görünür kılmanın pratik yöntemleri.</p>
         </div>
         <div class="meta">28 Nisan 2025 · 5 dk okuma</div>
       </article>
-      <article class="post">
-        <div class="thumb t3">💡</div>
-        <div class="post-body">
+      <article class="post reveal">
+        <div class="thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aktif dinleme görseli">
+            <defs><linearGradient id="b3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c5282"/><stop offset="1" stop-color="#0f2740"/></linearGradient></defs>
+            <rect width="400" height="225" fill="url(#b3)"/>
+            <g stroke="#e3c766" stroke-width="4" stroke-linecap="round">
+              <line x1="120" y1="112" x2="120" y2="88"/><line x1="145" y1="112" x2="145" y2="64"/><line x1="170" y1="112" x2="170" y2="98"/>
+              <line x1="200" y1="112" x2="200" y2="56"/><line x1="230" y1="112" x2="230" y2="80"/><line x1="255" y1="112" x2="255" y2="40"/><line x1="280" y1="112" x2="280" y2="94"/>
+            </g>
+            <line x1="95" y1="112" x2="305" y2="112" stroke="rgba(255,255,255,.4)" stroke-width="2"/>
+          </svg>
           <span class="tag">Kişisel Gelişim</span>
-          <h3>Danışmanın En Önemli Aracı: Dinlemek</h3>
-          <p>Çözüm üretmeden önce anlamak. Aktif dinlemenin müşteri ilişkilerini ve proje başarısını nasıl dönüştürdüğü.</p>
+        </div>
+        <div class="post-body">
+          <h3><a href="#">Danışmanın En Önemli Aracı: Dinlemek</a></h3>
+          <p>Çözüm üretmeden önce anlamak. Aktif dinlemenin müşteri ilişkilerini nasıl dönüştürdüğü.</p>
         </div>
         <div class="meta">10 Nisan 2025 · 4 dk okuma</div>
       </article>
@@ -207,52 +483,78 @@
 </section>
 
 <!-- İLETİŞİM -->
-<section id="iletisim">
+<section id="iletisim" class="contact dark">
   <div class="container">
-    <h2>İletişim</h2>
-    <p class="lead">Projeniz, sorunuz ya da sadece merhaba demek için bana yazın; en kısa sürede dönüş yaparım.</p>
+    <span class="kicker">İletişim</span>
+    <h2>Projenizi konuşalım</h2>
+    <p class="lead">İlk görüşme ücretsizdir. İhtiyacınızı dinler, doğru başlangıç noktasını birlikte belirleriz.</p>
     <div class="contact-grid">
-      <div class="contact-info">
-        <div class="item">
-          <div class="icon">✉️</div>
+      <div>
+        <div class="c-item">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
           <div><b>E-posta</b><span>hamit.sacan@ornek.com</span></div>
         </div>
-        <div class="item">
-          <div class="icon">📍</div>
-          <div><b>Konum</b><span>İstanbul, Türkiye</span></div>
+        <div class="c-item">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <div><b>Ofis</b><span>İstanbul, Türkiye</span></div>
         </div>
-        <div class="item">
-          <div class="icon">💼</div>
+        <div class="c-item">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v6.5M7.5 7.2v.1M12 16.5V13c0-1.6 3-1.9 3 0v3.5M12 13v3.5"/></svg></div>
           <div><b>LinkedIn</b><span>linkedin.com/in/hamitsacan</span></div>
         </div>
-        <div class="item">
-          <div class="icon">🕒</div>
-          <div><b>Çalışma Saatleri</b><span>Hafta içi 09:00 – 18:00</span></div>
+        <div class="c-item">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+          <div><b>Görüşme Saatleri</b><span>Hafta içi 09:00 – 18:00</span></div>
         </div>
+        <div class="note">Bu bir örnek sayfadır; form şu anda arka uca bağlı değildir. Gerçek bilgilerinizle güncellenebilir.</div>
       </div>
       <form onsubmit="event.preventDefault(); this.reset(); alert('Mesajınız alındı, teşekkürler! (Örnek form — arka uç bağlı değildir)');">
         <div class="form-row">
           <div><label for="ad">Ad Soyad</label><input id="ad" type="text" placeholder="Adınız Soyadınız" required></div>
           <div><label for="eposta">E-posta</label><input id="eposta" type="email" placeholder="ornek@mail.com" required></div>
         </div>
-        <label for="konu">Konu</label>
-        <input id="konu" type="text" placeholder="Mesajınızın konusu">
+        <div class="form-row">
+          <div><label for="firma">Kurum</label><input id="firma" type="text" placeholder="Kurum adı (opsiyonel)"></div>
+          <div><label for="konu">Konu</label>
+            <select id="konu" style="width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;background:var(--ivory);color:var(--ink)">
+              <option>Strateji Geliştirme</option><option>İş Süreçleri</option><option>Proje Yönetimi</option><option>Dijital Dönüşüm</option><option>Eğitim &amp; Koçluk</option><option>Diğer</option>
+            </select>
+          </div>
+        </div>
         <label for="mesaj">Mesajınız</label>
-        <textarea id="mesaj" rows="5" placeholder="Bana iletmek istediğiniz..." required></textarea>
-        <button class="btn" type="submit">Mesaj Gönder</button>
+        <textarea id="mesaj" rows="5" placeholder="İhtiyacınızı kısaca anlatın..." required></textarea>
+        <button class="btn btn-gold" type="submit">Görüşme Talebi Gönder</button>
       </form>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="socials">
-    <a href="#" aria-label="LinkedIn">LinkedIn</a>
-    <a href="#" aria-label="X">X / Twitter</a>
-    <a href="#" aria-label="E-posta">E-posta</a>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Hamit <b>Saçan</b></div>
+        <p>Strateji, iş süreçleri ve dijital dönüşümde işletmelerin güvenilir danışmanı.</p>
+      </div>
+      <div class="footer-links">
+        <div><b>Site</b><a href="#hizmetler">Hizmetler</a><a href="#surec">Süreç</a><a href="#hakkimda">Hakkımda</a><a href="#blog">Blog</a></div>
+        <div><b>İletişim</b><a href="#iletisim">Görüşme Talebi</a><a href="#">LinkedIn</a><a href="#">E-posta</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yil">2025</span> Hamit Saçan · Tüm hakları saklıdır.</span>
+      <span>İstanbul, Türkiye</span>
+    </div>
   </div>
-  © 2025 Hamit Saçan · Tüm hakları saklıdır.
 </footer>
+
+<script>
+  document.getElementById('yil').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
 
 </body>
 </html>
